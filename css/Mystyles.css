@@ -1,0 +1,60 @@
+.mb-51 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: whitesmoke;
+  font-family: "Times New Roman", Times, serif;
+}
+.navbar-brand {
+  font-family: "Times New Roman", Times, serif;
+  font-size: x-large;
+  color: whitesmoke;
+  background-color: dodgerblue;
+  border-radius: 10px;
+}
+.barreradetrump {
+  font-weight: 20px;
+  height: 75px;
+  background-color: whitesmoke;
+  border-radius: 10px;
+}
+.div1 {
+  font-weight: 20px;
+  height: 75px;
+  background-color: whitesmoke;
+}
+.div2 {
+  font-weight: 20px;
+  height: 75px;
+  background-color: whitesmoke;
+}
+#map {
+  height: 520px;
+  width: 100%;
+  border-radius: 12px;
+}
+
+.title {
+  font-family: "Times New Roman", Times, serif;
+  color: steelblue;
+  font-size: xx-large;
+}
+.Elotes {
+  font-family: cursive;
+  color: yellow;
+}
+.Tacos {
+  font-family: "Times New Roman", Times, serif;
+  color: brown;
+}
+.CHINA {
+  font-family: monospace;
+  color: orange;
+}
+.GORDITAS {
+  font-family: Arial, Helvetica, sans-serif;
+  color: rosybrown;
+}
+.pollo {
+  font-family: Helvetica;
+  color: red;
+}
